@@ -1,0 +1,61 @@
+
+@import url("base.css");
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.7fr) minmax(0, 1.3fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.profile-card {
+  padding: 0.8rem;
+  border: 2px solid var(--line-strong);
+  border-radius: 1.4rem 0.3rem 1.4rem 0.3rem;
+  background: var(--surface-inset);
+  box-shadow: var(--shadow-small);
+}
+
+.profile-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 2px solid var(--line);
+  border-radius: 0.4rem 1rem 0.4rem 1rem;
+}
+
+.profile-card figcaption {
+  padding: 0.7rem 0.2rem 0.1rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.about-fact {
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem 0.8rem 0.25rem 0.8rem;
+  background: var(--surface-inset);
+}
+
+.about-fact strong {
+  display: block;
+  color: var(--accent-strong);
+  font-family: var(--mono-font);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 680px) {
+  .about-grid,
+  .about-facts {
+    grid-template-columns: 1fr;
+  }
+}

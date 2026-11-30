@@ -1,0 +1,86 @@
+
+@import url("base.css");
+@import url("commissions.css");
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.price-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.price-column h2 {
+  margin: 0;
+  color: var(--accent-strong);
+  font-family: var(--display-font);
+  font-size: 1.2rem;
+}
+
+.price-column > p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.example-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.example-button {
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: 0.5rem 0.15rem 0.5rem 0.15rem;
+  background: var(--surface-inset);
+}
+
+.example-button:hover {
+  border-color: var(--accent);
+}
+
+.example-button img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.price-table {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+.price-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.25rem 0.55rem 0.25rem 0.55rem;
+  background: var(--surface-inset);
+}
+
+.price-row strong {
+  color: var(--accent-strong);
+  font-family: var(--mono-font);
+}
+
+.currency-note {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .price-grid {
+    grid-template-columns: 1fr;
+  }
+}

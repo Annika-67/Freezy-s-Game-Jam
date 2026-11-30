@@ -1,0 +1,46 @@
+
+@import url("base.css");
+
+.link-board {
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.link-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-height: 3.2rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem 0.9rem 0.35rem 0.9rem;
+  background: var(--surface-inset);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.link-list a:hover {
+  border-color: var(--accent);
+  background: linear-gradient(90deg, rgba(18, 205, 189, 0.2), rgba(46, 158, 232, 0.16));
+}
+
+.link-list small {
+  color: var(--ink-soft);
+  font-family: var(--mono-font);
+}
+
+@media (max-width: 640px) {
+  .link-list {
+    grid-template-columns: 1fr;
+  }
+}

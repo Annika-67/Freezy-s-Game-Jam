@@ -1,0 +1,63 @@
+
+@import url("base.css");
+@import url("commissions.css");
+
+.tos-board {
+  max-width: 62rem;
+  margin-inline: auto;
+}
+
+.tos-board h2,
+.tos-board h3 {
+  color: var(--accent-strong);
+  font-family: var(--display-font);
+}
+
+.tos-board h2 {
+  margin-top: 0;
+  font-size: clamp(1.25rem, 2.4vw, 1.8rem);
+}
+
+.tos-board h3 {
+  margin: 1.25rem 0 0.55rem;
+  font-size: 1.1rem;
+}
+
+.tos-board > p {
+  color: var(--ink-soft);
+}
+
+.tos-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.tos-column {
+  padding: 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem 0.9rem 0.35rem 0.9rem;
+  background: var(--surface-inset);
+}
+
+.tos-column h3 {
+  margin-top: 0;
+}
+
+.tos-column ul,
+.tos-rule-list {
+  margin-bottom: 0;
+  padding-left: 1.2rem;
+}
+
+.tos-column li + li,
+.tos-rule-list li + li {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 680px) {
+  .tos-columns {
+    grid-template-columns: 1fr;
+  }
+}

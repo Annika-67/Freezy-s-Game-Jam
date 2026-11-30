@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" data-page="gallery" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Art Gallery |Freezy's Game Jam</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="assets/images/Freezy_Favicon.png">
+    <!-- FAVICON END -->
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- FONTS END -->
+
+    <link rel="stylesheet" href="css/gallery.css">
+    <script src="js/site.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="header-strip"><span class="header-status"><span class="status-dot" aria-hidden="true"></span>ANNIKANICOLAS.COM</span><button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Switch to dark mode</button></div>
+        <div class="brand-row">
+          <!-- HEADER IMAGE -->
+          <a class="header-banner-link" ><img class="header-banner" src="assets/images/FreezyRazor_Header.png" alt="Wide header image placeholder; replace with your own PNG or JPEG"></a>
+          <!-- HEADER IMAGE END-->
+        </div>
+      </header>
+
+      <div class="content-grid">
+        <aside class="sidebar" aria-label="Website navigation">
+          <div class="sidebar-panel">
+            <p class="panel-kicker">PAUSE MENU</p><h2 class="sidebar-title">Navigation Bar</h2>
+            <nav class="side-nav" aria-label="Main navigation">
+              <a class="nav-link" data-nav-page="home" href="index.html"><span>Home</span><span aria-hidden="true"</span></a>
+              <a class="nav-link" data-nav-page="about" href="about.html"><span>About Me</span><span aria-hidden="true"</span></a>
+              <a class="nav-link" data-nav-page="gallery" href="gallery.html"><span>Art Gallery</span><span aria-hidden="true"</span></a>
+              <a class="nav-link" data-nav-page="faq" href="faq.html"><span>FAQ</span><span aria-hidden="true"</span></a>
+              <a class="nav-link" data-nav-page="links" href="links.html"><span>Links</span><span aria-hidden="true"></span></a>
+              <a class="nav-link" data-nav-page="commissions" href="commissions.html"><span>Art Commissions</span><span aria-hidden="true"</span></a>
+              <a class="nav-link" data-nav-page="contact" href="contact.html"><span>Contact Me</span><span aria-hidden="true"</span></a>
+            </nav>
+           
+        </aside>
+
+        <main class="main-panel" id="main-content">
+          <div class="page-heading">
+            <div><p class="eyebrow">ART ARCHIVE</p><h1>Art Gallery</h1>
+              <p>This is pretty much my art porfolio. Click on any of my art to see the full picture!</p></div>
+            <span class="page-heading-meta">Loading: Complete!</span>
+          </div>
+
+          <section class="page-card" aria-labelledby="gallery-title">
+            <h2 class="section-heading" id="gallery-title">Browse by category</h2>
+            <div class="gallery-toolbar" data-filter-group role="group" aria-label="Filter artwork categories">
+              <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All work</button>
+              <button class="filter-button" type="button" data-filter="fanart" aria-pressed="false">Fanart</button>
+              <button class="filter-button" type="button" data-filter="original" aria-pressed="false">Original Content</button>
+              <button class="filter-button" type="button" data-filter="sketches" aria-pressed="false">Sketches & Doodles</button>
+              <button class="filter-button" type="button" data-filter="silly" aria-pressed="false">Silly Stuff</button>
+              <button class="filter-button" type="button" data-filter="videos" aria-pressed="false">Videos</button>
+            </div>
+            <p class="gallery-count" data-gallery-count>10 pieces shown</p>
+
+            <div class="gallery-grid">
+
+              <!-- GALLERY ITEMS -->
+              <article data-gallery-item data-category="fanart">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/Fluttershee.png" data-lightbox-type="image" data-caption="Fluttershy — My favorite MLP character ever!">
+                  <img src="assets/images/Fluttershee.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Fluttershy</strong><small>Fanart · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="fanart">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/FREEZYRAZOR_ZINE_PAGE.png" data-lightbox-type="image" data-caption="My contribution for the Zinelanders: A Skylanders Zine!">
+                  <img src="assets/images/FREEZYRAZOR_ZINE_PAGE.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Skylanders Zine</strong><small>Zine Page · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="original">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/DEC_SECRET SHARTERRR.png" data-lightbox-type="image" data-caption="Drew this as a way to celebrate Christmas two years ago~">
+                  <img src="assets/images/DEC_SECRET SHARTERRR.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Christmas Art!</strong><small>Original Content · 2024</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="original">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/Breezy Freezy.png" data-lightbox-type="image" data-caption=" Freezy Razor, my OC and the mascot of this website!">
+                  <img src="assets/images/Breezy Freezy.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Freezy Breezy</strong><small>Original Content · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="sketches">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/aaa.png" data-lightbox-type="image" data-caption="A doodle I made for a classmate.">
+                  <img src="assets/images/aaa.png"  loading="lazy">
+                  <span class="gallery-card-body"><strong>Danny Boi My Friend</strong><small>Doodle · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="sketches">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/Roadie Boadie.png" data-lightbox-type="image" data-caption="Drawing one of my current favorite Looney Tunes characters: the Roadrunner!">
+                  <img src="assets/images/Roadie Boadie.png"  loading="lazy">
+                  <span class="gallery-card-body"><strong>Meep Meep!</strong><small>Sketch · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="sketches">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/HAPPY 13TH BIRTHDAY MFS without text.png" data-lightbox-type="image" data-caption="Drew this messy doodle for the anniversary for one of my favorite games ever!">
+                  <img src="assets/images/HAPPY 13TH BIRTHDAY MFS without text.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Skylanders Swap Force</strong><small>Sketch · 2025</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="silly">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/head nurse is best girl.png" data-lightbox-type="image" data-caption="Nothing much to say about this one.">
+                  <img src="assets/images/head nurse is best girl.png" loading="lazy">
+                  <span class="gallery-card-body"><strong>Kitty Nurse</strong><small>Headshot · 2026</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="fanart">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/images/Me when I fucking GET YOU.png" data-lightbox-type="image" data-caption="I am quite proud of how I did the lineart for this one">
+                  <img src="assets/images/Me when I fucking GET YOU.png"  loading="lazy">
+                  <span class="gallery-card-body"><strong>Kyaahh!!</strong><small>Fanart · 2025</small></span>
+                </button>
+              </article>
+              <article data-gallery-item data-category="videos">
+                <button class="gallery-card" type="button" data-lightbox-trigger data-lightbox-src="assets/videos/Spy VS Spy Valentines Day Loop Animation.mp4" data-lightbox-type="video" data-lightbox-poster="assets/images/Valentines_Day_Thumbnail.png" data-caption="My first attempt at animating in Adobe Animate! It's just a small looping animation.">
+                  <video src="assets/videos/Spy VS Spy Valentines Day Loop Animation.mp4" poster="assets/images/Valentines_Day_Thumbnail.png" muted loop autoplay playsinline aria-label="assets/images/Valentines_Day_Thumbnail.png"></video>
+                  <span class="gallery-card-body"><strong>SvS Valentines Day!</strong><small>Animation · 2026</small></span>
+                </button>
+              </article>
+              <!-- GALLERY ITEMS END -->
+            </div>
+
+        </main>
+      </div>
+
+      <footer class="site-footer"><div class="footer-strip"><span>Copyright © 2026 Freezy Razor — All Rights Reserved</span>
+        <span class="footer-links"><a href="links.html">Links</a><a href="contact.html">Contact</a><a href="commissions.html">Commissions</a></span></div></footer>
+    </div>
+
+    <div class="lightbox" data-lightbox hidden role="dialog" aria-modal="true" aria-label="Expanded artwork viewer">
+      <div class="lightbox-dialog"><button class="lightbox-close" type="button" data-lightbox-close aria-label="Close expanded artwork">×</button><div class="lightbox-media-frame" data-lightbox-media></div><p class="lightbox-caption" data-lightbox-caption></p></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+
+@import url("base.css");
+
+.commission-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.commission-nav a {
+  flex: 1 1 9rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.3rem 0.8rem 0.3rem 0.8rem;
+  background: var(--surface-inset);
+  color: var(--ink);
+  text-align: center;
+  text-decoration: none;
+}
+
+.commission-nav a:hover,
+.commission-nav a[aria-current="page"] {
+  border-color: var(--accent);
+  background: linear-gradient(90deg, rgba(18, 205, 189, 0.22), rgba(46, 158, 232, 0.2));
+}
+
+.commission-faq {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.commission-faq details {
+  overflow: hidden;
+  padding: 0;
+}
+
+.commission-faq summary {
+  padding: 0.85rem 1rem;
+  color: var(--accent-strong);
+  cursor: pointer;
+  font-family: var(--display-font);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.commission-faq summary::marker {
+  color: var(--accent);
+}
+
+.commission-faq .faq-answer {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  color: var(--ink-soft);
+}
+
+.commission-faq-link {
+  display: inline-block;
+  margin: 0 1rem 1rem;
+}

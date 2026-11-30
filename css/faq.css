@@ -1,0 +1,35 @@
+
+@import url("base.css");
+
+.faq-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.faq-list details {
+  overflow: hidden;
+  padding: 0;
+}
+
+.faq-list summary {
+  padding: 0.85rem 1rem;
+  color: var(--accent-strong);
+  cursor: pointer;
+  font-family: var(--display-font);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.faq-list summary::marker {
+  color: var(--accent);
+}
+
+.faq-answer {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  color: var(--ink-soft);
+}
+
+.faq-answer strong {
+  color: var(--ink);
+}
